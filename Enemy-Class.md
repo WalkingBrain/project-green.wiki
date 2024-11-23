@@ -2,6 +2,7 @@ The Enemy class inherits from the Entity class, but expands on it quite a lot. N
 
 Attributes:
 * name: str
+* max_hp: float
 * hp: float
 * defense: float
 * attack: float
