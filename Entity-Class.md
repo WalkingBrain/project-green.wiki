@@ -8,7 +8,7 @@ Attributes:
 * is_alive: bool
 
 Methods:
-* take_damage(self, damage) - damages for set amount, no output
-* heal(self, amount) - heals for set amount, then outputs to console the amount of healing
-* talk(self, words) - talks
+* take_damage(self, damage): damages for set amount, no output
+* heal(self, amount): heals for set amount, then outputs to console the amount of healing
+* talk(self, words): prints self.name says: words
 
