@@ -14,6 +14,9 @@ Attributes:
 * constant_multiplier: float
 
 Methods:
+* take_damage(self, damage): damages for set amount, no output
+* heal(self, amount): heals for set amount, then outputs to console the amount of healing
+* talk(self, words): prints self.name says: words
 * action_attack(self, target, weapon): Calls weapon.attack_weapon(target, self) if weapon != None, else calls fist.attack_weapon(target, self)
 * say_info(self): Lists its attributes, excluding is_alive and experience_worth
 * calculate_constant_multiplier(self): returns 0.99 + self.level / 100, used for level scaling
